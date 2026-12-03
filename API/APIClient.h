@@ -35,6 +35,8 @@ const char* apiclient_get_login_ip(void);
 const char* apiclient_get_package_name(void);
 const char* apiclient_get_package_data(const char* key);
 
+bool apiclient_is_activated(void);
+
 void apiclient_on_check_package(apiclient_dict_callback success, apiclient_dict_callback failure);
 void apiclient_on_check_device(apiclient_dict_callback success, apiclient_dict_callback failure);
 void apiclient_on_login(const char* inputKey, apiclient_dict_callback success, apiclient_dict_callback failure);
